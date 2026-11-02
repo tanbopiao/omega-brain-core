@@ -1,0 +1,13 @@
+# Ω-Brain-Core 节点配置示例（复制为 settings.yaml 后填写）
+node:
+  name: "your-node"
+  role: "executor"        # executor | gateway | inspector
+schedule:
+  timezone: "Asia/Shanghai"
+release:
+  backup_before_change: true
+  dual_domain_verify: true
+  audit_trail: true
+gateway:
+  mcp_listen: "127.0.0.1:9120"
+  # 内核鉴权与真值仲裁不在本框架内，请接入你自己的受控基线
