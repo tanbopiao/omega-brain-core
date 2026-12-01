@@ -32,13 +32,34 @@
 ## 快速开始
 
 ```bash
-git clone https://github.com/huodouai/omega-brain-core.git
+git clone https://github.com/tanbopiao/omega-brain-core.git
 cd omega-brain-core
 cp config/example.settings.yaml config/settings.yaml  # 填入你的节点参数
-./bin/bootstrap.sh --dry-run                           # 先演练，再实跑
+python3 omega_brain_core_cli.py self                  # 巡检器 6 项自检
+python3 omega_brain_core_cli.py demo                  # 巡检演示
+python3 -m unittest discover -v                       # 全量测试
 ```
 
-详细部署文档见 `docs/`，白皮书体系见火斗云智AIOS 官网。
+当前版本（v0.1.x）已可用的可执行件是**巡检与守护工具** `omega_inspector`：节点配置三查（配置结构 / 发布留痕 / 水位守卫）＋巡检报告封印与篡改现形。`bin/bootstrap.sh` 等执行层脚本按路线在 v0.2 脱敏包上架，此前 README 指向的脚本路径尚未提供，以本节命令为准。详细部署文档见 `docs/`，白皮书体系见火斗云智AIOS 官网。
+
+## 术语映射
+
+| 道统语义 | 工程语义 |
+| --- | --- |
+| 磁针寻北 | 可审计发布流水线（改前备份 → 双端验收 → 留痕回执） |
+| 种子投喂 | 外部输入经校验后进入记忆池的投喂闭环 |
+| 水位守卫 | 目录文件数阈值巡检，越限即报 |
+| 留痕回执 | 发布流水线三件套 JSON 留痕（backup / dual_verify / receipt） |
+| 巡检封印 | 巡检报告 HMAC 封印，篡改现形（TamperError） |
+
+## 仓库内容（六件套）
+
+- `omega_inspector.py`：巡检与守护工具核心（配置三查＋封印篡改现形，stdlib only）
+- `test_omega_inspector.py`：单元测试（24 项）
+- `omega_brain_core_cli.py`：CLI（`self` 自检 6 断言 / `demo` 演示）
+- `examples/demo.py`：可运行示例
+- `tests/regression.md`：回归测试记录
+- `config/example.settings.yaml` ＋ `docs/architecture.md`：配置样例与架构总览
 
 ## 开源协议
 

@@ -3,3 +3,4 @@ config/settings.yaml
 *.key
 __pycache__/
 *.log
+.nfs*
