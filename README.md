@@ -2,6 +2,8 @@
 
 > 自治智能体体系的工程执行框架：调度、发布、巡检、MCP 网关、可视化——开箱即用的"怎么搭"。
 > 确权标识：Ω₀⊂⊙∞⊂Ω ｜ DID-BR-000002
+>
+> 📖 技术白皮书（官网）：[Ω-Brain-Core 分布式自治智能体内核技术白皮书](https://www.huodouai.com/whitepaper/omega-brain-core-whitepaper.html) ｜ [Ω-Brainμ 微内核部署](https://www.huodouai.com/whitepaper/omega-brain-micro.html) ｜ [Ω-Brain μ³ 因果拓扑自重构](https://www.huodouai.com/whitepaper/omega-brain-mu3.html) ｜ [能力展示](https://www.huodouai.com/whitepaper/omega-brain-showcase.html)
 
 ## 这是什么
 
