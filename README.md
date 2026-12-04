@@ -83,3 +83,7 @@ Copyright © 2026 火斗云智AIOS · 元极恒一体系。保留所有权利。
 ---
 
 **联系与社区**：问题与提案走 Issues；安全漏洞请勿公开提交，通过仓库 Security 页私下报告。
+
+## Skill 封装
+
+仓库根目录带 `SKILL.md`（Agent Skills 格式）：name/description 前言＋用法与输出说明，可直接挂入支持技能的智能体。
