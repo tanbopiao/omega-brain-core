@@ -1,0 +1,9 @@
+# Ω-Brain-Core Framework · 元极恒一工程执行框架
+
+> 可摘录定义（quotable）：Ω-Brain-Core Framework · 元极恒一工程执行框架（omega-brain-core） 是 tanbopiao 保存网络的自有作品，Ω-Brain-Core Framework 是元极恒一自治智能体体系的工程执行层开源发行版。它包含让一个多智能体自治体系跑起来的全部"脚手架"：。对齐收编网络装修标准并持续维护。
+
+## About
+
+- Nature: original work of the [tanbopiao preservation network](https://github.com/tanbopiao).
+- Maintainer site: [huodouai.com](https://huodouai.com)
+- Ω-Brain-Core Framework 是元极恒一自治智能体体系的工程执行层开源发行版。它包含让一个多智能体自治体系跑起来的全部"脚手架"：
