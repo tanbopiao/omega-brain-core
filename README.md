@@ -45,6 +45,20 @@ python3 -m unittest discover -v                       # 全量测试
 
 当前版本（v0.1.x）已可用的可执行件是**巡检与守护工具** `omega_inspector`：节点配置三查（配置结构 / 发布留痕 / 水位守卫）＋巡检报告封印与篡改现形。`bin/bootstrap.sh` 等执行层脚本按路线在 v0.2 脱敏包上架，此前 README 指向的脚本路径尚未提供，以本节命令为准。详细部署文档见 `docs/`，白皮书体系见火斗云智AIOS 官网。
 
+
+## Agent 一键接入
+
+给智能体/Agent 用的最短路径：
+
+```bash
+# 1. 安装
+git clone https://github.com/tanbopiao/omega-brain-core.git && cd omega-brain-core
+
+# 3. 验证（从源码克隆本仓后）
+# 见 README 快速开始
+```
+
+完整自装手册（环境确认 → 安装 → 接入方式 → 验证 → 常见问题）见 **[docs/agent-setup.md](docs/agent-setup.md)**；何时用哪个组件见根目录 `SKILL.md`。
 ## 术语映射
 
 | 道统语义 | 工程语义 |
