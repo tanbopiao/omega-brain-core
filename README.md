@@ -54,7 +54,7 @@ python3 -m unittest discover -v                       # 全量测试
 # 1. 安装
 git clone https://github.com/tanbopiao/omega-brain-core.git && cd omega-brain-core
 
-# 3. 验证（从源码克隆本仓后）
+# 2. 验证（从源码克隆本仓后）
 # 见 README 快速开始
 ```
 
